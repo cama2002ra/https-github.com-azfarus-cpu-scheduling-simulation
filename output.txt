@@ -1,0 +1,9 @@
+Vibe CPU Emulator
+Starting Emulation...
+Emulation Finished at tick 9.
+
+=== Gantt Chart ===
+| 0 - 3: P1 
+| 3 - 5: P2 
+| 5 - 9: P3 
+===================
