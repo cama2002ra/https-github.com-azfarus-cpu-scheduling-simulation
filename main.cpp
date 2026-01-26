@@ -8,13 +8,13 @@ int main() {
     std::cout << "Vibe CPU Emulator" << std::endl;
 
     // Create Scheduler
-    // FCFSScheduler fcfs;
+    FCFSScheduler fcfs;
     // SJFScheduler sjf;
-    PreemptiveSJFScheduler psjf;
+    // PreemptiveSJFScheduler psjf;
     // PriorityScheduler prioritySched;
 
     // Create Emulator
-    Emulator emulator(&psjf);
+    Emulator emulator(&fcfs);
 
     int numProcesses;
     std::cout << "Enter number of processes: ";
