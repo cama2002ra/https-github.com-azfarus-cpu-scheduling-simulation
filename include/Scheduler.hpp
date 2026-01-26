@@ -55,4 +55,14 @@ public:
     //TODO: declare any necessary variables here
 };
 
+class RRScheduler : public Scheduler {
+public:
+    void addProcess(Process* process) override;
+    Process* nextProcess() override;
+
+private:
+    int quanta=2;
+    std::queue<Process*> readyQueue;
+};
+
 #endif // SCHEDULER_HPP
