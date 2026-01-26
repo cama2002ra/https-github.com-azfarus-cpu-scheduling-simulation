@@ -63,3 +63,15 @@ Process* PriorityScheduler::nextProcess() {
     
     return p;
 }
+
+void RRScheduler::addProcess(Process* process) {
+    // TODO
+}
+
+Process* RRScheduler::nextProcess() {
+    // TODO
+
+    Process* p = nullptr;
+    
+    return p;
+}
