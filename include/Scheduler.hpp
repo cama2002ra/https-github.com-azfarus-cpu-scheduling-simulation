@@ -33,9 +33,9 @@ public:
     void addProcess(Process* process) override;
     Process* nextProcess() override;
 
-    
-    //TODO: declare any necessary variables here
-        
+private:
+    std::vector<Process*> readyList;
+    Process* currentProcess = nullptr;
 };
 
 class PreemptiveSJFScheduler : public Scheduler {
@@ -43,8 +43,8 @@ public:
     void addProcess(Process* process) override;
     Process* nextProcess() override;
 
-    //TODO: declare any necessary variables here
-
+private:
+    std::vector<Process*> readyList;
 };
 
 class PriorityScheduler : public Scheduler {
@@ -52,7 +52,9 @@ public:
     void addProcess(Process* process) override;
     Process* nextProcess() override;
 
-    //TODO: declare any necessary variables here
+private:
+    std::vector<Process*> readyList;
+    Process* currentProcess = nullptr;
 };
 
 class RRScheduler : public Scheduler {
@@ -61,8 +63,10 @@ public:
     Process* nextProcess() override;
 
 private:
-    int quanta=2;
+    int quanta = 2;
+    int currentQuantumUsed = 0;
     std::queue<Process*> readyQueue;
+    Process* currentProcess = nullptr;
 };
 
 #endif // SCHEDULER_HPP
